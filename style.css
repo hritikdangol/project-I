@@ -110,18 +110,29 @@ body{
 }
 
 .welcome-buttons a{
-    text-decoration:none;
-    background:#a1ffd5;
-    color:#0f4c35;
-    padding:14px 30px;
-    border-radius:30px;
-    font-weight:bold;
-    transition:0.3s;
+    text-decoration: none;
+    color: #0f4c35;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.b1{
+    background: #a1ffd5;
 }
 
-.welcome-buttons a:hover{
-    background:#7ff3c0;
-    transform:translateY(-3px);
+.b2{
+    background: #ff9800;
+    color: white;
+}
+.b1:hover{
+    background: #7ff3c0;
+    transform: translateY(-3px);
+}
+
+.b2:hover{
+    background: #e68900;
+    transform: translateY(-3px);
 }
 
 body{
